@@ -32,6 +32,10 @@ Plataforma web del evento comercial **Jardín Sale Week** — fin de semana larg
 - Google Analytics 4
 - Netlify (deploy)
 
+## Demo en vivo
+
+**Sitio público de ofertas:** [enzomantay-del.github.io/jardin-sale-week/ofertas.html](https://enzomantay-del.github.io/jardin-sale-week/ofertas.html)
+
 ## Configuración
 
 1. Copiá `js/supabase-config.example.js` → `js/supabase-config.js`

@@ -7,7 +7,6 @@ Thumbs.db
 .netlify/
 
 # Credenciales locales (usar supabase-config.example.js como plantilla)
-js/supabase-config.js
 js/admin-access.js
 
 # Archivos de debug / temporales
